@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #fff0f5, #ffe6eb);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #d6336c;
+}
+
+.card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.signature {
+  text-align: right;
+  margin-top: 20px;
+  color: #d6336c;
+}
+
+.love-section {
+  text-align: center;
+  margin: 40px 0;
+}
+
+#loveButton {
+  background: #ff4d6d;
+  border: none;
+  color: white;
+  padding: 15px 30px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+#loveButton:hover {
+  background: #e63956;
+  transform: scale(1.05);
+}
+
+#loveText {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #d6336c;
+  transition: opacity 0.4s;
+}
+
+/* Animações */
+.fade-in {
+  animation: fade 1.5s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Corações */
+.hearts span {
+  position: fixed;
+  bottom: -10px;
+  color: #ff4d6d;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
